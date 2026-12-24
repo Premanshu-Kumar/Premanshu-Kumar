@@ -46,7 +46,7 @@ I test my models on data they have never seen, and I say where they fall short. 
 
 ### [ASTRA](https://github.com/yeshika-02/ASTRA)
 
-A team research project that sorts variable stars by how their light changes, using NASA TESS data. Built with [Soumyadeb Tripathy](https://github.com/Rexy-5097), [yeshika-02](https://github.com/yeshika-02), Lakshya Agarwal and Arnav Singh.
+A team research project that sorts variable stars by how their light changes, using NASA TESS data. **I worked on the data and the model.** Built with [Soumyadeb Tripathy](https://github.com/Rexy-5097), [yeshika-02](https://github.com/yeshika-02), Lakshya Agarwal and Arnav Singh.
 
 `Python` `PyTorch` `ONNX` `Next.js` `Three.js`
 
