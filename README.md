@@ -6,16 +6,22 @@
 </a>
 <img src="assets/numbers.svg" alt="6 projects, each with its weak spot published. 2,545 unseen examples used to test my models. 60 LeetCode problems solved in this repo. 285 contributions in the year to 24 December 2026." width="100%">
 
-**I build machine learning models from raw data, then test whether they deserve to be believed.** When a simple baseline beats my model, I publish that too.
-
-I'm open to internships, data and AI roles, remote work and relocation.
-
 <p>
   <a href="https://premanshu.netlify.app"><img src="assets/link-portfolio.svg" alt="Portfolio" height="38"></a>
   <a href="https://www.linkedin.com/in/premanshukumar"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="38"></a>
   <a href="https://leetcode.com/u/premanshuu/"><img src="assets/link-leetcode.svg" alt="LeetCode" height="38"></a>
   <a href="mailto:premanshuu@outlook.com"><img src="assets/link-email.svg" alt="Email" height="38"></a>
 </p>
+
+## About me
+
+I'm Premanshu, a computer science student at Lovely Professional University. I work across four fields: data science, AI and machine learning, full stack development and digital marketing.
+
+They fit together. Data shows what is happening, a model suggests what comes next, a web app puts it in someone's hands, and marketing helps the right people find it.
+
+I test my models on data they have never seen, and I say where they fall short. My goal is to work on problems where a good model, or a good product, changes what someone does next.
+
+**I'm open to** internships, data and AI roles, remote work and relocation.
 
 ## What I work on
 
@@ -36,29 +42,71 @@ I'm open to internships, data and AI roles, remote work and relocation.
 
 <img src="assets/results.svg" alt="ASTRA sorted 78.2% of 142 unseen stars correctly, but a simple baseline scored 86.6%. Airlytics has an average error of 640 fare units on 2,093 flights, against 1,514 for linear regression. Oncopath caught 114 of 155 cancerous CT slices and missed 41." width="100%">
 
-## Projects
+## Selected projects
+
+### [Arbiter](https://github.com/Premanshu-Kumar/Arbiter)
+
+Ask a spreadsheet a question in plain English. It plans, writes, runs and checks its own code to answer.
+
+`Python` `LangGraph` `Ollama` `DuckDB` `Streamlit`
+
+- **Your data stays on your machine.** The language model runs locally through Ollama.
+- **Deciding is separate from writing.** A small decision engine picks SQL or Python, chooses the chart and judges the result. The language model only writes the code and the report.
+- **Generated code is checked first,** then run in a sandbox with a time limit. If it fails, the error goes back for a limited number of retries.
+- **Still to do:** publish a measured comparison of the decision engine with a language model.
+
+[Read the case study](https://premanshu.netlify.app/work#case-arbiter)
+
+### [Revenue-Recovery](https://github.com/Premanshu-Kumar/Revenue-Recovery)
+
+An agent that finds failed payments and overdue invoices, then plans how to follow up. Built for the AI revenue recovery track of a Razorpay challenge.
+
+`Python` `FastAPI` `scikit-learn` `React` `Docker`
+
+- **The agent never has the last word.** Fixed rules can allow an action, block it or send it to a person, and every decision goes into an audit log.
+- **Clear limits:** it can act alone up to ₹10,000, a person must approve anything above ₹50,000, and it stops after three retries or messages.
+- **Follow-ups in three languages:** English, Hindi and Hinglish.
+- **Still to do:** test it on real payment history. Payments are simulated for now, so its totals aren't real money recovered.
+
+[Read the case study](https://premanshu.netlify.app/work#case-revenue-recovery)
+
+### [Oncopath](https://github.com/Premanshu-Kumar/Oncopath)
+
+Looks for pancreatic cancer in CT slices, with heatmaps that show where the network was looking.
+
+`Python` `TensorFlow` `FastAPI` `Next.js` `Docker`
+
+- **239 of 310 test slices correct (77.1%),** with a ResNet50 model trained in two phases and an area under the ROC curve of 0.889.
+- **It missed 41 of 155 cancerous slices.** That is far too many for clinical use, so this is a learning project, not a diagnostic tool.
+- **Image loading is 3.19 times faster** after I rebuilt it, from 93.8 to 299.1 images per second.
+- **Still to do:** remove 70 duplicate files, some shared between the test and validation sets, and score it again.
+
+[Read the case study](https://premanshu.netlify.app/work#case-oncopath) or [open the project page](https://premanshu-kumar.github.io/Oncopath/)
+
+### [Airlytics](https://github.com/Premanshu-Kumar/Airlytics)
+
+Estimates what a flight should cost from its route, airline, timing and stops, then explains what drove the price.
+
+`Python` `scikit-learn` `XGBoost` `SHAP` `FastAPI` `Next.js`
+
+- **R² of 0.902 on 2,093 unseen flights,** the best of five models I compared.
+- **Average error of 640 fare units,** against 1,514 for linear regression.
+- **Every estimate is explained** with SHAP. Flight duration mattered most, followed by airline.
+- **Still to do:** improve the rare, expensive tickets, where the errors are largest.
+
+[Read the case study](https://premanshu.netlify.app/work#case-airlytics)
+
+## More projects
 
 | Project | What it does | Built with |
 |---|---|---|
 | **[ASTRA](https://github.com/Premanshu-Kumar/ASTRA)**<br>[Case study](https://premanshu.netlify.app/work#case-astra) | Sorts variable stars by how their light changes, using NASA TESS data | PyTorch, ONNX, Next.js, Three.js |
-| **[Airlytics](https://github.com/Premanshu-Kumar/Airlytics)**<br>[Case study](https://premanshu.netlify.app/work#case-airlytics) | Estimates what a flight should cost, and explains why | scikit-learn, XGBoost, SHAP, FastAPI |
-| **[Arbiter](https://github.com/Premanshu-Kumar/Arbiter)**<br>[Case study](https://premanshu.netlify.app/work#case-arbiter) | Answers questions about a spreadsheet by writing, running and checking its own code, on your machine | LangGraph, Ollama, DuckDB, Streamlit |
-| **[Revenue-Recovery](https://github.com/Premanshu-Kumar/Revenue-Recovery)**<br>[Case study](https://premanshu.netlify.app/work#case-revenue-recovery) | Follows up on failed payments and overdue invoices, and asks a person before anything above ₹50,000 | FastAPI, React, scikit-learn, Docker |
 | **[Cognexa](https://github.com/Premanshu-Kumar/Cognexa)**<br>[Case study](https://premanshu.netlify.app/work#case-cognexa) | Answers questions from your own documents and names its sources | Flask, ChromaDB, LangChain |
-| **[Oncopath](https://github.com/Premanshu-Kumar/Oncopath)**<br>[Case study](https://premanshu.netlify.app/work#case-oncopath) | Looks for pancreatic cancer in CT slices, with heatmaps showing where the network looked | TensorFlow, FastAPI, Next.js, Docker |
 
-<details>
-<summary><b>What still needs work</b></summary>
-<br>
+**What still needs work**
 
 - **ASTRA:** the baseline's win suggests a problem with the labels, so the accuracy needs re-checking. The trained weights aren't published yet.
-- **Airlytics:** errors are largest on rare, expensive tickets, and the fares are historical.
-- **Arbiter:** I haven't yet published a comparison of its decision engine with a language model.
-- **Revenue-Recovery:** payments are simulated, so its totals aren't money recovered for a real business.
 - **Cognexa:** answer quality hasn't been measured yet.
-- **Oncopath:** it misses too many cancerous slices for clinical use. It's a learning project, not a diagnostic tool.
-
-</details>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
