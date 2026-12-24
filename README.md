@@ -4,7 +4,7 @@
     <img src="assets/dragons.webp" alt="Premanshu Kumar: data science, AI/ML, full stack and digital marketing. An ice dragon and a fire dragon fight in a storm." width="100%">
   </picture>
 </a>
-<img src="assets/numbers.svg" alt="6 projects, each with its weak spot published. 2,545 unseen examples used to test my models. 60 LeetCode problems solved in this repo. 285 contributions in the year to 24 December 2026." width="100%">
+<img src="assets/numbers.svg" alt="6 projects, each with its weak spot published. 2,545 unseen examples used to test the models. 60 LeetCode problems solved in this repo. 285 contributions in the year to 24 December 2026." width="100%">
 
 <p>
   <a href="https://premanshu.netlify.app"><img src="assets/link-portfolio.svg" alt="Portfolio" height="38"></a>
@@ -28,7 +28,7 @@ I test my models on data they have never seen, and I say where they fall short. 
 <table>
   <tr>
     <td width="50%" valign="top"><b>Data science</b><br>Cleaning, exploring and modelling data, then explaining what drives the result.<br><sub><a href="https://github.com/Premanshu-Kumar/Airlytics">Airlytics</a></sub></td>
-    <td width="50%" valign="top"><b>AI and machine learning</b><br>Deep learning, document search and agents that work within fixed rules.<br><sub><a href="https://github.com/Premanshu-Kumar/ASTRA">ASTRA</a>, <a href="https://github.com/Premanshu-Kumar/Oncopath">Oncopath</a>, <a href="https://github.com/Premanshu-Kumar/Arbiter">Arbiter</a>, <a href="https://github.com/Premanshu-Kumar/Cognexa">Cognexa</a></sub></td>
+    <td width="50%" valign="top"><b>AI and machine learning</b><br>Deep learning, document search and agents that work within fixed rules.<br><sub><a href="https://github.com/Rexy-5097/ASTRA">ASTRA</a>, <a href="https://github.com/Premanshu-Kumar/Oncopath">Oncopath</a>, <a href="https://github.com/Premanshu-Kumar/Arbiter">Arbiter</a>, <a href="https://github.com/Premanshu-Kumar/Cognexa">Cognexa</a></sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>Full stack</b><br>APIs in Python and interfaces in React and Next.js, so a model becomes something people can use.<br><sub><a href="https://github.com/Premanshu-Kumar/Revenue-Recovery">Revenue-Recovery</a>, <a href="https://github.com/Premanshu-Kumar/Portfolio-Premanshu">Portfolio</a></sub></td>
@@ -40,9 +40,22 @@ I test my models on data they have never seen, and I say where they fall short. 
 
 ## Results, including the bad ones
 
-<img src="assets/results.svg" alt="ASTRA sorted 78.2% of 142 unseen stars correctly, but a simple baseline scored 86.6%. Airlytics has an average error of 640 fare units on 2,093 flights, against 1,514 for linear regression. Oncopath caught 114 of 155 cancerous CT slices and missed 41." width="100%">
+<img src="assets/results.svg" alt="ASTRA, a team project, sorted 78.2% of 142 unseen stars correctly, but a simple baseline scored 86.6%. Airlytics has an average error of 640 fare units on 2,093 flights, against 1,514 for linear regression. Oncopath caught 114 of 155 cancerous CT slices and missed 41." width="100%">
 
 ## Selected projects
+
+### [ASTRA](https://github.com/Rexy-5097/ASTRA)
+
+A team research project that sorts variable stars by how their light changes, using NASA TESS data. Built with [Soumyadeb Tripathy](https://github.com/Rexy-5097), [yeshika-02](https://github.com/yeshika-02), Lakshya Agarwal and Arnav Singh.
+
+`Python` `PyTorch` `ONNX` `Next.js` `Three.js`
+
+- **78.2% of 142 unseen stars sorted correctly** across five classes, with a network that combines a CNN and a transformer.
+- **It reads each star twice:** once as brightness over time, and once folded over the star's own period.
+- **A simple baseline scored 86.6%** on the same stars, which suggests a problem with the labels.
+- **Still to do:** re-check the labels and publish the trained weights.
+
+[Read the case study](https://premanshu.netlify.app/work#case-astra)
 
 ### [Arbiter](https://github.com/Premanshu-Kumar/Arbiter)
 
@@ -100,12 +113,10 @@ Estimates what a flight should cost from its route, airline, timing and stops, t
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[ASTRA](https://github.com/Premanshu-Kumar/ASTRA)**<br>[Case study](https://premanshu.netlify.app/work#case-astra) | Sorts variable stars by how their light changes, using NASA TESS data | PyTorch, ONNX, Next.js, Three.js |
 | **[Cognexa](https://github.com/Premanshu-Kumar/Cognexa)**<br>[Case study](https://premanshu.netlify.app/work#case-cognexa) | Answers questions from your own documents and names its sources | Flask, ChromaDB, LangChain |
 
 **What still needs work**
 
-- **ASTRA:** the baseline's win suggests a problem with the labels, so the accuracy needs re-checking. The trained weights aren't published yet.
 - **Cognexa:** answer quality hasn't been measured yet.
 
 <img src="assets/divider.svg" alt="" width="100%">
