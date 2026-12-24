@@ -28,7 +28,7 @@ I test my models on data they have never seen, and I say where they fall short. 
 <table>
   <tr>
     <td width="50%" valign="top"><b>Data science</b><br>Cleaning, exploring and modelling data, then explaining what drives the result.<br><sub><a href="https://github.com/Premanshu-Kumar/Airlytics">Airlytics</a></sub></td>
-    <td width="50%" valign="top"><b>AI and machine learning</b><br>Deep learning, document search and agents that work within fixed rules.<br><sub><a href="https://github.com/Rexy-5097/ASTRA">ASTRA</a>, <a href="https://github.com/Premanshu-Kumar/Oncopath">Oncopath</a>, <a href="https://github.com/Premanshu-Kumar/Arbiter">Arbiter</a>, <a href="https://github.com/Premanshu-Kumar/Cognexa">Cognexa</a></sub></td>
+    <td width="50%" valign="top"><b>AI and machine learning</b><br>Deep learning, document search and agents that work within fixed rules.<br><sub><a href="https://github.com/yeshika-02/ASTRA">ASTRA</a>, <a href="https://github.com/Premanshu-Kumar/Oncopath">Oncopath</a>, <a href="https://github.com/Premanshu-Kumar/Arbiter">Arbiter</a>, <a href="https://github.com/Premanshu-Kumar/Cognexa">Cognexa</a></sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>Full stack</b><br>APIs in Python and interfaces in React and Next.js, so a model becomes something people can use.<br><sub><a href="https://github.com/Premanshu-Kumar/Revenue-Recovery">Revenue-Recovery</a>, <a href="https://github.com/Premanshu-Kumar/Portfolio-Premanshu">Portfolio</a></sub></td>
@@ -44,7 +44,7 @@ I test my models on data they have never seen, and I say where they fall short. 
 
 ## Selected projects
 
-### [ASTRA](https://github.com/Rexy-5097/ASTRA)
+### [ASTRA](https://github.com/yeshika-02/ASTRA)
 
 A team research project that sorts variable stars by how their light changes, using NASA TESS data. Built with [Soumyadeb Tripathy](https://github.com/Rexy-5097), [yeshika-02](https://github.com/yeshika-02), Lakshya Agarwal and Arnav Singh.
 
