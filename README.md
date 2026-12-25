@@ -31,7 +31,7 @@ I test my models on data they have never seen, and I say where they fall short. 
     <td width="50%" valign="top"><b>AI and machine learning</b><br>Deep learning, document search and agents that work within fixed rules.<br><sub><a href="https://github.com/yeshika-02/ASTRA">ASTRA</a>, <a href="https://github.com/Premanshu-Kumar/Oncopath">Oncopath</a>, <a href="https://github.com/Premanshu-Kumar/Arbiter">Arbiter</a>, <a href="https://github.com/Premanshu-Kumar/Cognexa">Cognexa</a></sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><b>Full stack</b><br>APIs in Python and interfaces in React and Next.js, so a model becomes something people can use.<br><sub><a href="https://github.com/Premanshu-Kumar/Revenue-Recovery">Revenue-Recovery</a>, <a href="https://github.com/Premanshu-Kumar/Portfolio-Premanshu">Portfolio</a></sub></td>
+    <td width="50%" valign="top"><b>Full stack</b><br>APIs in Python and interfaces in React and Next.js, so a model becomes something people can use.<br><sub><a href="https://github.com/Premanshu-Kumar/Arbiter">Arbiter</a>, <a href="https://github.com/Premanshu-Kumar/Revenue-Recovery">Revenue-Recovery</a>, <a href="https://github.com/Premanshu-Kumar/Portfolio-Premanshu">Portfolio</a></sub></td>
     <td width="50%" valign="top"><b>Digital marketing</b><br>SEO, social media, ads and content.</td>
   </tr>
 </table>
@@ -59,14 +59,15 @@ A team research project that sorts variable stars by how their light changes, us
 
 ### [Arbiter](https://github.com/Premanshu-Kumar/Arbiter)
 
-Ask a spreadsheet a question in plain English. It plans, writes, runs and checks its own code to answer.
+Ask a CSV or Excel file a question in plain English, and see how it got the answer. **[Try it live](https://askarbiter.vercel.app)**
 
-`Python` `LangGraph` `Ollama` `DuckDB` `Streamlit`
+`Python` `LangGraph` `Ollama` `DuckDB` `FastAPI` `React` `TypeScript` `Office.js`
 
-- **Your data stays on your machine.** The language model runs locally through Ollama.
-- **Deciding is separate from writing.** A small decision engine picks SQL or Python, chooses the chart and judges the result. The language model only writes the code and the report.
-- **Generated code is checked first,** then run in a sandbox with a time limit. If it fails, the error goes back for a limited number of retries.
-- **Still to do:** publish a measured comparison of the decision engine with a language model.
+- **Use it where you like:** online, as a website on your PC, inside desktop Excel, or in Streamlit.
+- **Deciding is separate from writing.** A small decision engine, or built-in rules, picks SQL or Python, chooses the chart and judges the result. A local AI model writes the code. The online demo uses rules only, with no AI model.
+- **It doesn't trust the AI's numbers.** In testing, a summary said 250 people had joined when the table said 27. Now a summary with a number that isn't in the result is replaced by the computed answer.
+- **8 of 8 results correct** in a small check with known answers, at about 19 seconds per question, down from about 40.
+- **Still to do:** compare the decision engine with a language model, and isolate generated Python more strongly.
 
 [Read the case study](https://premanshu.netlify.app/work#case-arbiter)
 
@@ -113,11 +114,11 @@ Estimates what a flight should cost from its route, airline, timing and stops, t
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Cognexa](https://github.com/Premanshu-Kumar/Cognexa)**<br>[Case study](https://premanshu.netlify.app/work#case-cognexa) | Answers questions from your own documents and names its sources | Flask, ChromaDB, LangChain |
+| **[Cognexa](https://github.com/Premanshu-Kumar/Cognexa)**<br>[Case study](https://premanshu.netlify.app/work#case-cognexa) | Answers questions from your own documents, checks each answer against them and highlights the sentence it came from. 19 of 20 AI answers were right when checked by hand | Flask, React, ChromaDB, SQLite, Docker |
 
 **What still needs work**
 
-- **Cognexa:** answer quality hasn't been measured yet.
+- **Cognexa:** only 20 AI answers have been checked so far. A test of all 153 questions is under way.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
